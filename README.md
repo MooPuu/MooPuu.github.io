@@ -17,7 +17,7 @@ Android app can verify itself and run as a fullscreen Trusted Web Activity
 
 - **Web app:** https://moopuu.github.io/prompt-engineer/
 - **Mobile UI:** https://moopuu.github.io/prompt-engineer/mobile/
-- **Android APK:** https://github.com/MooPuu/prompt-engineer/releases/tag/v1.5.0
+- **Android APK:** https://github.com/MooPuu/prompt-engineer/releases/latest
 - **Repository:** https://github.com/MooPuu/prompt-engineer
 
 ## Update the signing fingerprint
